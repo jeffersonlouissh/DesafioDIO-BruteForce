@@ -4,9 +4,20 @@ Utilizar ferramentas do Kali Linux como Medusa para simular um ataque de penetra
 
 Criar Listas de Usuarios comuns e Senhas
 
-medusa -h 192.168.56.101 -U users.txt -P pass.txt -M ftp -t 6
--U informa a lista de usuarios
--P informa a lista de senhas
--M indica o ataque no serviço ftp
--t configura para usar 6 threads
+Implementando nosso ataque com medusa
+`medusa -h 192.168.56.101 -U users.txt -P pass.txt -M ftp -t 6`
+
+- -h Ip alvo
+- -U informa a lista de usuarios
+- -P informa a lista de senhas
+- -M indica o ataque no serviço ftp
+- -t configura para usar 6 threads
+
+* o programa testar varias combinacoes com base a lista de usuarios de senhas ate conseguir ter sucesso
+
+**Saida**
 ![ScreenShot bruteforce no serviço ftp e obtivendo sucesso](imgs/screenshot-medusa-ftp-ataque.png)
+
+\*\* Depois de ter conseguir a senha e usuario pelo medusa, conseguimos ter acesso ao prompt do ftp
+
+![entrando-no-propmt-do-ftp](imgs/entrando-no-propmt-do-ftp.png)
