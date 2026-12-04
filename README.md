@@ -21,3 +21,16 @@ Implementando nosso ataque com medusa
 \*\* Depois de ter conseguir a senha e usuario pelo medusa, conseguimos ter acesso ao prompt do ftp
 
 ![entrando-no-propmt-do-ftp](imgs/entrando-no-propmt-do-ftp.png)
+
+\*\* Utilizando medusa para realizar um acesso forcado em formularios web
+
+![formulário web (DVWA)](imgs/formulariowebDVWA.png)
+
+**Ataque em cadeia e password Spraying**
+
+**Enumerando os Usuarios com enum4linux**
+
+`enum4linux -a 192.168.56.101`
+
+![Enum4Linux output)](imgs/enum4linux1.png)
+![Enum4Linux output)](imgs/enum4linux2.png)
